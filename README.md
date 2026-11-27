@@ -1,21 +1,28 @@
-### Hi there 👋, I'm Moklesur Rahman
+# Moklesur Rahman
 
-<!-- **MMRBD/MMRBD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
+**Mobile Software Engineer | Android, Flutter, and Kotlin Multiplatform**
 
-Here are some ideas to get you started:
+I build native Android and cross-platform mobile apps. At Barikoi Technologies, I work on mapping, navigation, and field sales applications. I've also shipped mobile apps for healthcare, financial services, education, and customer support.
 
-- 🔭 I’m currently working on [Vegan Solutions](https://www.vegans.it).
-- 🌱 I’m currently learning **iOS, SwiftUI**
-- 👯 I’m looking to collaborate on **Content Creator**
-<!-- - 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ... -->
+## Selected mobile work
 
-## Languages and Tools:
-[Android](https://www.android.com/), [Flutter](https://flutter.dev/), [SwiftUI](https://developer.apple.com/documentation/swiftui/), [Java](https://www.java.com/), [Dart](https://dart.dev/), [Kotlin](https://kotlinlang.org/), [Swift](https://developer.apple.com/swift/)
+| Project | My contribution |
+| --- | --- |
+| [Pykars](https://play.google.com/store/apps/details?id=com.barikoi.pykars) | Contributed to a field sales and retail operations app using Kotlin Multiplatform and Compose Multiplatform. |
+| [Barikoi Maps](https://play.google.com/store/apps/details?id=com.barikoi.barikoi) | Developed Android mapping, location, and navigation features using MapLibre. |
+| Flutter apps for Tradevision Limited and Amin Mohammad Group | Delivered four Flutter apps, including customer support and field engineer service workflows. |
 
-<!-- ![Flutter](https://developer.android.com/images/logos/android.svg)
-![Flutter](https://camo.githubusercontent.com/d54cb8a71c6e700018b4d1390e6178d544f5713b618cb11e3d9513640a82d0c9/68747470733a2f2f7777772e766563746f726c6f676f2e7a6f6e652f6c6f676f732f646172746c616e672f646172746c616e672d69636f6e2e737667)![Flutter](https://dev.java/assets/images/java-logo-60.png)![Flutter](https://yt3.ggpht.com/QfykgcpEnn5dDj_yG8NwtcQiSiSSZuT091pzEACtBECGh7xuVydpV2l6rEw1IJB0kzLQaTKnfg=s68-c-k-c0x00ffffff-no-rj)![Flutter](https://yt3.ggpht.com/QfykgcpEnn5dDj_yG8NwtcQiSiSSZuT091pzEACtBECGh7xuVydpV2l6rEw1IJB0kzLQaTKnfg=s68-c-k-c0x00ffffff-no-rj) -->
+## Code samples
 
+- [StarWarExplorer](https://github.com/MMRBD/StarWarExplorer) is a Kotlin Android demo focused on maintainable, testable app architecture.
+- [Flutter MVVM with Provider](https://github.com/MMRBD/mvvm_flutter_with_provider) demonstrates MVVM and state management with Provider in Flutter.
+- [AppIcon Studio](https://github.com/MMRBD/mobile-app-asset-generator) generates Android and iOS app assets in the browser.
+
+## Technical skills
+
+- **Android:** Kotlin, Jetpack Compose, Coroutines, Flow, Hilt, Room, MapLibre
+- **Cross-platform:** Flutter, Dart, Kotlin Multiplatform, Compose Multiplatform
+- **Architecture and testing:** MVVM, MVI, Clean Architecture, REST APIs, Ktor, unit testing
+- **iOS:** Swift and SwiftUI
+
+Based in Dhaka, Bangladesh · [Connect with me on LinkedIn](https://www.linkedin.com/in/moklesur/)
